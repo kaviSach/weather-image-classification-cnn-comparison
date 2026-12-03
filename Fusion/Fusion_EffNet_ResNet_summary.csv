@@ -1,0 +1,2 @@
+Model,Test Accuracy,Precision,Recall,F1-Score,Train Acc (final),Val Acc (final),Train Loss (final),Val Loss (final),Test Loss,Train Time (s),Latency (ms/img),Throughput (img/s),Model Size (MB)
+Fusion_EffNet_ResNet,0.967,0.9677,0.967,0.9672,0.9639,0.9543,0.091,0.1117,0.0975,1558.3,207.98,4.8,117.18

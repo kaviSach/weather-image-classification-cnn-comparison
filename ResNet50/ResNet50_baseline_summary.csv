@@ -1,0 +1,2 @@
+Model,Test Accuracy,Precision,Recall,F1-Score,Train Acc (final),Val Acc (final),Train Loss (final),Val Loss (final),Test Loss,Train Time (s),Latency (ms/img),Throughput (img/s),Model Size (MB)
+ResNet50_baseline,0.9619,0.9623,0.9619,0.9619,0.9579,0.9391,0.1012,0.1459,0.0952,1217.4,123.09,8.1,95.12

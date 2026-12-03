@@ -1,0 +1,2 @@
+Model,Test Accuracy,Precision,Recall,F1-Score,Train Acc (final),Val Acc (final),Train Loss (final),Val Loss (final),Test Loss,Train Time (s),Latency (ms/img),Throughput (img/s),Model Size (MB)
+Custom_CNN,0.868,0.868,0.868,0.8677,0.8481,0.7741,0.4135,0.6522,0.4067,1601.1,23.96,41.7,1.38

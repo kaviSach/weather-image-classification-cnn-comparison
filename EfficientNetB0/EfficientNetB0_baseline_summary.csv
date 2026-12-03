@@ -1,0 +1,2 @@
+Model,Test Accuracy,Precision,Recall,F1-Score,Train Acc (final),Val Acc (final),Train Loss (final),Val Loss (final),Test Loss,Train Time (s),Latency (ms/img),Throughput (img/s),Model Size (MB)
+EfficientNetB0_baseline,0.901,0.9008,0.901,0.9003,0.9388,0.9137,0.1636,0.2099,0.236,425.7,33.71,29.7,17.12

@@ -1,0 +1,20 @@
+# Trained model weights (up to 117 MB each) are not tracked; see README "Trained models"
+*.keras
+*.h5
+*.hdf5
+# Data
+weather_data/
+data/
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+# Local scratch
+archive/
